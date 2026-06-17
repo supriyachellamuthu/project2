@@ -20,7 +20,7 @@ app.use((err, req, res, next) => {
     message: err.message,
   });
 });
-app.use("/api/atm", require("./routes/atmRoutes"));
+app.use("/api/atm", require("./routes/atmroutes"));
 
 app.listen(process.env.PORT || 5000, () => {
   console.log("Server Running");
